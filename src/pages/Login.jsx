@@ -39,8 +39,8 @@ const Login = () => {
                 <img src={Logo} className='size-50' />
               </div>
               <div className="space-y-2">
-                <h1 className="text-2xl font-black text-[#C2964D] tracking-tighter uppercase">MOSOQ Portal</h1>
-                <p className="text-[#e1b672] text-sm font-bold uppercase tracking-widest">Preparación Empresarial</p>
+                <h1 className="text-2xl font-black text-[#C2964D] tracking-tighter uppercase">MOSOQ</h1>
+                <p className="text-[#e1b672] text-sm font-bold uppercase tracking-widest">Proveedor Listo</p>
               </div>
               <div className="space-y-4 pt-6">
                 <button onClick={() => setStep('login')} className="w-full py-4 bg-[#741121] text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:border-[#C2964D] hover:text-[#C2964D] transition-all flex items-center justify-center gap-3 shadow-xl">
@@ -66,7 +66,7 @@ const Login = () => {
                 <img src={Logo} className='size-50' />
               </div>
                 <h2 className="text-xl font-black text-[#C2964D] uppercase tracking-tight">Acceso</h2>
-                <p className="text-[10px] font-bold text-[#e1b672] uppercase tracking-[0.2em]">Login Mossoq</p>
+                <p className="text-[10px] font-bold text-[#e1b672] uppercase tracking-[0.2em]">Login Mosoq</p>
               </div>
               
               <form onSubmit={handleLogin} className="space-y-6 text-left">

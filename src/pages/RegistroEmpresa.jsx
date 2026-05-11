@@ -44,7 +44,7 @@ const RegistroEmpresa = () => {
                 key={t}
                 onClick={() => setSubTab(t)}
                 className={`text-[10px] font-black uppercase tracking-widest pb-1 border-b-2 transition-all ${
-                  subTab === t ? 'border-sky-500 text-sky-600' : 'border-transparent text-slate-400 hover:text-slate-600'
+                  subTab === t ? 'border-[#741121] text-[#741121]' : 'border-transparent text-slate-400 hover:text-slate-600'
                 }`}
               >
                 {t === 'datos' ? 'Datos Generales' : t === 'representante' ? 'Representante' : 'Sector y Operación'}
@@ -127,7 +127,7 @@ const RegistroEmpresa = () => {
           <div className="mt-10 pt-6 border-t border-slate-50 flex justify-between items-center">
             <p className="text-[9px] text-slate-400 italic">Cada empresa cuenta con un código único de registro.</p>
             {subTab == 'operaciones' && (
-              <button onClick={Crear} className="px-10 py-3 bg-sky-500 hover:bg-sky-600 text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-xl shadow-sky-500/20 transition-all flex items-center gap-2">
+              <button onClick={Crear} className="px-10 py-3 bg-[#741121] hover:border-[#C2964D] hover:text-[#C2964D] text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-xl shadow-[#74112271] transition-all flex items-center gap-2">
                 Registrar Empresa <ArrowRight size={14} />
               </button>
             )}
@@ -135,11 +135,11 @@ const RegistroEmpresa = () => {
         </div>
       </div>
 
-      <div className="bg-amber-50 rounded-xl p-6 border border-amber-100 flex gap-4 items-start">
-        <AlertCircle className="text-amber-500 shrink-0" size={24} />
+      <div className="bg-[#741121] rounded-xl p-6 border border-amber-100 flex gap-4 items-start">
+        <AlertCircle className="text-white shrink-0" size={24} />
         <div className="space-y-1">
-          <p className="text-xs font-bold text-amber-800 uppercase tracking-tight">Información de Regla de Negocio:</p>
-          <p className="text-[11px] text-amber-700 leading-relaxed">No se podrá generar el diagnóstico final si la empresa no completa los datos mínimos obligatorios (marcados con *).</p>
+          <p className="text-xs font-bold text-white uppercase tracking-tight">Información de Regla de Negocio:</p>
+          <p className="text-[11px] text-white leading-relaxed">No se podrá generar el diagnóstico final si la empresa no completa los datos mínimos obligatorios (marcados con *).</p>
         </div>
       </div>
     </div>

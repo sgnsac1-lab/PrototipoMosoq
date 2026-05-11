@@ -7,13 +7,13 @@ const PasaporteDigitalEmpresa = () => {
 
   return (
     <div id="module-passport" className="max-w-4xl mx-auto space-y-12 py-10">
-      <div className="relative bg-[#1b1c44] p-12 rounded-2xl shadow-2xl overflow-hidden text-white border-l-12 border-sky-500">
+      <div className="relative bg-[#741121] p-12 rounded-2xl shadow-2xl overflow-hidden text-white border-l-12 border-[#9c0821]">
         <div className="absolute -right-32 -top-32 w-80 h-80 bg-white/5 rounded-full"></div>
         
         <div className="relative flex flex-col md:flex-row justify-between items-start md:items-center gap-16">
           <div className="space-y-10 flex-1">
             <div className="space-y-1">
-              <p className="text-[11px] uppercase tracking-[0.4em] font-black text-sky-400">Pasaporte Digital</p>
+              <p className="text-[11px] uppercase tracking-[0.4em] font-black text-[#C2964D]">Pasaporte Digital</p>
               <h1 className="text-4xl font-black tracking-tighter italic">MOSOQ</h1>
             </div>
             
@@ -62,7 +62,7 @@ const PasaporteDigitalEmpresa = () => {
         </button>
         <button 
           onClick={() => setIsDeriving(true)}
-          className="px-10 py-5 bg-sky-500 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl flex items-center justify-center gap-3 hover:bg-sky-600 transition-all shadow-xl shadow-sky-500/30"
+          className="px-10 py-5 bg-[#741121] text-white hover:border-[#C2964D] hover:text-[#C2964D] text-[11px] font-black uppercase tracking-[0.2em] rounded-xl flex items-center justify-center gap-3 transition-all shadow-xl shadow-[#74112272]"
         >
           <ArrowRight size={20} /> Derivar a Certificación Aliada
         </button>

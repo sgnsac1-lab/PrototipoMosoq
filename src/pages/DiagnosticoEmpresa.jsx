@@ -32,8 +32,8 @@ const DiagnosticoEmpresa = () => {
             onClick={() => setActiveStep(i)}
             className={`flex-none px-5 py-3 rounded-xl flex flex-col items-center gap-1 transition-all border ${
               activeStep === i 
-              ? 'bg-sky-500 text-white border-sky-600 shadow-lg shadow-sky-500/20' 
-              : 'bg-white text-slate-400 border-slate-100 hover:border-slate-300'
+              ? 'bg-[#741121] text-[#C2964D] shadow-lg shadow-[#74112272] hover:border-[#C2964D]' 
+              : 'bg-white text-slate-400 border-slate-100 hover:border-[#C2964D] hover:text-[#C2964D]'
             }`}
           >
             <cat.icon size={18} />
@@ -49,7 +49,7 @@ const DiagnosticoEmpresa = () => {
         className="bg-white p-10 rounded-xl border border-slate-100 shadow-sm space-y-8"
       >
         <div className="flex justify-between items-center mb-4">
-          <h2 className="text-xl font-black text-slate-800 tracking-tight uppercase">Evaluación: {categories[activeStep].title}</h2>
+          <h2 className="text-xl font-black text-[#741121] tracking-tight uppercase">Evaluación: {categories[activeStep].title}</h2>
           <span className="text-[10px] font-black text-slate-300 uppercase tracking-widest bg-slate-50 px-3 py-1 rounded-lg">Fase {activeStep + 1} / 8</span>
         </div>
 
@@ -59,9 +59,9 @@ const DiagnosticoEmpresa = () => {
               <p className="text-sm font-bold text-slate-700 mb-4 leading-relaxed">¿Cuenta la organización con un {categories[activeStep].title.toLowerCase()} definido y documentado bajo los estándares actuales de la industria?</p>
               <div className="flex flex-col sm:flex-row gap-4">
                 {['Cumple Totalmente', 'Parcialmente', 'No Cumple'].map((opt) => (
-                  <label key={opt} className="flex-1 flex items-center gap-3 p-3 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-sky-300 transition-all group/opt">
-                    <input type="radio" name={`q-${activeStep}-${q}`} className="accent-sky-500" />
-                    <span className="text-xs font-bold text-slate-500 group-hover/opt:text-sky-600 uppercase tracking-tighter">{opt}</span>
+                  <label key={opt} className="flex-1 flex items-center gap-3 p-3 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-[#C2964D] transition-all group/opt">
+                    <input type="radio" name={`q-${activeStep}-${q}`} className="accent-[#C2964D]" />
+                    <span className="text-xs font-bold text-slate-500 group-hover/opt:text-[#C2964D] uppercase tracking-tighter">{opt}</span>
                   </label>
                 ))}
               </div>
@@ -79,7 +79,7 @@ const DiagnosticoEmpresa = () => {
           </button>
           <button 
             onClick={() => activeStep < 7 ? setActiveStep(prev => prev + 1) : null}
-            className="px-8 py-3 bg-sky-500 text-white text-[10px] font-black uppercase tracking-widest rounded-lg hover:bg-sky-600 shadow-xl shadow-sky-500/20"
+            className="px-8 py-3 bg-[#741121] text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-xl shadow-[#7411225b]"
           >
             {activeStep === 7 ? 'Enviar Diagnóstico Final' : 'Siguiente Categoría'}
           </button>

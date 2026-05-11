@@ -14,7 +14,7 @@ const EvidenciaEmpresa = () => {
               key={cat} 
               onClick={() => setSelectedCat(cat)}
               className={`w-full flex items-center justify-between p-3 rounded-lg transition-all ${
-                selectedCat === cat ? 'bg-sky-50 text-sky-600 border border-sky-100' : 'text-slate-500 hover:bg-slate-50 border border-transparent'
+                selectedCat === cat ? 'bg-[#74112243] text-[#C2964D] border border-sky-100' : 'text-slate-500 hover:bg-[#74112243] border border-transparent'
               }`}
             >
               <div className="flex items-center gap-3">
@@ -36,7 +36,7 @@ const EvidenciaEmpresa = () => {
             <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-300" />
             <input type="text" placeholder="Buscar en esta categoría..." className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl outline-none focus:border-sky-500 text-sm" />
           </div>
-          <button className="px-8 py-2.5 bg-sky-500 text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-lg shadow-sky-500/20 hover:bg-sky-600 transition-all flex items-center gap-2">
+          <button className="px-8 py-2.5 bg-[#741121] text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-lg shadow-[#74112266]  transition-all flex items-center gap-2">
             <Plus size={16} /> Subir Evidencia
           </button>
         </div>
@@ -60,7 +60,7 @@ const EvidenciaEmpresa = () => {
                 <tr key={i} className="hover:bg-slate-50/50 transition-all text-xs font-bold text-slate-600 group">
                   <td className="px-6 py-5">
                     <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 bg-slate-50 rounded-lg flex items-center justify-center text-slate-400 group-hover:text-sky-500 transition-colors">
+                      <div className="w-10 h-10 bg-slate-50 rounded-lg flex items-center justify-center text-slate-400 group-hover:text-[#C2964D] transition-colors">
                         <FileCheck size={20} />
                       </div>
                       <div>
@@ -78,7 +78,7 @@ const EvidenciaEmpresa = () => {
                     </span>
                   </td>
                   <td className="px-6 py-5 text-right">
-                    <button className="p-2 text-slate-300 hover:text-sky-500 transition-all">
+                    <button className="p-2 text-slate-300 hover:text-[#C2964D] transition-all">
                       <Download size={16} />
                     </button>
                   </td>

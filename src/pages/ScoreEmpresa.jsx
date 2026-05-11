@@ -5,7 +5,7 @@ const ScoreEmpresa = () => {
     <div id="module-score" className="max-w-4xl mx-auto space-y-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center bg-white p-10 rounded-xl card-shadow border border-slate-100">
         <div className="flex flex-col items-center justify-center space-y-6">
-            <h2 className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Score de Preparación</h2>
+            <h2 className="text-[10px] font-black text-[#741121] uppercase tracking-[0.2em]">Score de Preparación</h2>
             <div className="relative flex items-center justify-center">
             <svg className="w-52 h-52">
                 <circle cx="104" cy="104" r="94" stroke="currentColor" strokeWidth="16" fill="transparent" className="text-slate-100" />
@@ -30,7 +30,7 @@ const ScoreEmpresa = () => {
         </div>
         
         <div className="space-y-6 text-center md:text-left">
-            <h3 className="text-2xl font-bold text-slate-800 leading-tight tracking-tight">Estado: Preparación Parcial Detectada</h3>
+            <h3 className="text-2xl font-bold text-[#741121] leading-tight tracking-tight">Estado: Preparación Parcial Detectada</h3>
             <p className="text-slate-500 text-sm leading-relaxed">Su empresa cuenta con una base sólida pero presenta brechas importantes en SST y Control de Procesos que deben ser atendidas antes de una homologación oficial.</p>
             
             <div className="space-y-4 pt-4">
@@ -58,14 +58,14 @@ const ScoreEmpresa = () => {
         </div>
         </div>
         
-        <div className="bg-slate-900 p-8 rounded-xl text-white flex flex-col md:flex-row justify-between items-center gap-8 card-shadow relative overflow-hidden">
+        <div className="bg-[#741121] p-8 rounded-xl text-white flex flex-col md:flex-row justify-between items-center gap-8 card-shadow relative overflow-hidden">
         <div className="absolute right-0 top-0 w-32 h-32 bg-sky-500/10 rounded-full translate-x-12 -translate-y-12"></div>
         <div className="relative z-10">
-            <p className="text-sky-400 text-[10px] font-black uppercase tracking-[0.2em] mb-2">Siguiente Paso Estratégico</p>
+            <p className="text-[#C2964D] text-[10px] font-black uppercase tracking-[0.2em] mb-2">Siguiente Paso Estratégico</p>
             <h3 className="text-xl font-bold tracking-tight">Cierre de Brechas Críticas en Seguridad Salud en el Trabajo</h3>
             <p className="text-sm opacity-60 mt-1 max-w-md italic font-light leading-relaxed">La resolución de estas brechas le permitirá alcanzar el Nivel Verde (Score {'>'}85) y emitir su Pasaporte Digital.</p>
         </div>
-        <button className="px-10 py-4 bg-sky-500 text-white text-[10px] font-black uppercase tracking-[0.2em] rounded-lg shadow-xl shadow-sky-500/30 hover:bg-sky-600 hover:-translate-y-1 transition-all">
+        <button className="px-10 py-4 bg-[#C2964D] text-white text-[10px] font-black uppercase tracking-[0.2em] rounded-lg shadow-xl shadow-[#c2954d82] hover:bg-[#88662f] hover:-translate-y-1 transition-all">
             Ver Plan de Acción
         </button>
         </div>

@@ -5,10 +5,10 @@ const Reportes_BrechasEmpresa = () => {
     <div id="module-gaps" className="space-y-8 max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
         <div>
-            <h1 className="text-xl font-black text-slate-800 tracking-tight uppercase">Reporte de Brechas y Plan de Mejora</h1>
+            <h1 className="text-xl font-black text-[#741121] tracking-tight uppercase">Reporte de Brechas y Plan de Mejora</h1>
             <p className="text-slate-500 text-sm">Priorización estratégica de acciones pendientes para alcanzar el Pasaporte Verde.</p>
         </div>
-        <button className="flex items-center gap-2 text-sky-600 text-[10px] font-black uppercase tracking-widest bg-white px-5 py-3 rounded-lg border border-slate-200 shadow-sm hover:shadow-md transition-all">
+        <button className="flex items-center gap-2 text-[#C2964D] text-[10px] font-black uppercase tracking-widest bg-white px-5 py-3 rounded-lg border border-slate-200 shadow-sm hover:shadow-md transition-all">
             <Download size={14} /> Exportar Plan Maestro
         </button>
         </div>

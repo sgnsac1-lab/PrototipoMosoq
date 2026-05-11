@@ -41,7 +41,7 @@ const ControlOperativoEmpresa = () => {
                 {[1, 2, 3, 4].map((i) => (
                 <div 
                 key={i} 
-                className="aspect-square bg-slate-100 rounded-xl border-2 border-dashed border-slate-200 flex flex-col items-center justify-center gap-2 text-slate-400 group hover:border-sky-300 hover:text-sky-500 transition-all cursor-pointer overflow-hidden relative"
+                className="aspect-square bg-slate-100 rounded-xl border-2 border-dashed border-slate-200 flex flex-col items-center justify-center gap-2 text-slate-400 group hover:border-[#C2964D] hover:text-[#C2964D] transition-all cursor-pointer overflow-hidden relative"
                 >
                 <Plus size={24} />
                 <span className="text-[9px] font-black uppercase">Cargar Foto {i}</span>

@@ -69,9 +69,9 @@ const EmpresasRegistradas = () => {
             {isAuditModalOpen && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-100 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-6">
                 <motion.div initial={{ scale: 0.95, y: 20 }} animate={{ scale: 1, y: 0 }} className="bg-white max-w-3xl w-full rounded-2xl shadow-2xl overflow-hidden">
-                  <div className="p-8 border-b border-slate-100 flex justify-between items-center bg-slate-900 text-white">
+                  <div className="p-8 border-b border-slate-100 flex justify-between items-center bg-[#741121] text-white">
                     <div>
-                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-sky-400">Auditoría en Curso</p>
+                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#C2964D]">Auditoría en Curso</p>
                       <h3 className="text-xl font-black uppercase tracking-tight">{selectedAudit?.razon_social}</h3>
                     </div>
                     <button onClick={() => setIsAuditModalOpen(false)} className="text-white/40 hover:text-white font-black">Cerrar</button>
@@ -88,7 +88,7 @@ const EmpresasRegistradas = () => {
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-100">
                         <p className="text-[9px] font-black text-slate-400 uppercase mb-1">Score Actual</p>
-                        <p className="text-xl font-black text-sky-500">{selectedAudit?.score}%</p>
+                        <p className="text-xl font-black text-[#C2964D]">{selectedAudit?.score}%</p>
                       </div>
                     </div>
 
@@ -126,7 +126,7 @@ const EmpresasRegistradas = () => {
                   <div className="p-8 bg-slate-50 border-t border-slate-100 flex justify-between items-center">
                     <p className="text-[10px] text-slate-400 font-bold uppercase italic">Reporte generado vía MOSOQ Central</p>
                     <div className="flex gap-4">
-                      <button onClick={() => setIsAuditModalOpen(false)} className="px-8 py-3 bg-slate-900 text-white text-[10px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-slate-900/20">Validar Bloque</button>
+                      <button onClick={() => setIsAuditModalOpen(false)} className="px-8 py-3 bg-[#741121] text-white text-[10px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-slate-900/20">Validar Bloque</button>
                     </div>
                   </div>
                 </motion.div>

@@ -5,7 +5,7 @@ const DashboardAdmin = () => {
   return (
      <div id="dashboard-view" className="space-y-6">
         <div className="flex justify-between items-center">
-        <h1 className="text-xl font-bold text-slate-800 tracking-tight">Dashboard e Indicadores Gerenciales</h1>
+        <h1 className="text-xl font-bold text-[#741121] tracking-tight">Dashboard e Indicadores Gerenciales</h1>
         <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 bg-white px-3 py-1.5 rounded-full border border-slate-100 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
             Datos en Tiempo Real
@@ -27,7 +27,7 @@ const DashboardAdmin = () => {
                 <span className="text-[9px] font-black text-emerald-500 bg-emerald-50 px-1.5 py-0.5 rounded uppercase">{stat.trend}</span>
             </div>
             <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">{stat.label}</p>
-            <p className="text-xl font-black text-slate-800">{stat.value}</p>
+            <p className="text-xl font-black text-[#741121]">{stat.value}</p>
             </div>
         ))}
         </div>
@@ -55,7 +55,7 @@ const DashboardAdmin = () => {
             </div>
         </div>
         
-        <div className="bg-slate-900 p-6 rounded-xl text-white relative overflow-hidden flex flex-col justify-between">
+        <div className="bg-[#741121] p-6 rounded-xl text-white relative overflow-hidden flex flex-col justify-between">
             <div className="absolute top-0 right-0 w-32 h-32 bg-sky-500/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
             <div className="relative z-10">
             <h2 className="text-[10px] font-black mb-6 opacity-40 uppercase tracking-[0.3em]">Operaciones Piura</h2>
@@ -70,7 +70,7 @@ const DashboardAdmin = () => {
                 </div>
             </div>
             </div>
-            <button className="mt-8 py-3 bg-sky-500 hover:bg-sky-600 rounded-lg text-[10px] font-black uppercase tracking-widest transition-all">
+            <button className="mt-8 py-3 bg-[#C2964D] hover:bg-[#896730] rounded-lg text-[10px] font-black uppercase tracking-widest transition-all">
             Exportar Reporte KPIs
             </button>
         </div>

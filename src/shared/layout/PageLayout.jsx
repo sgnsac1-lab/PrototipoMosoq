@@ -64,7 +64,7 @@ const PageLayout = ({children}) => {
 
 
   return (
-     <div className="h-screen bg-slate-50 flex text-slate-900 font-sans selection:bg-sky-100 selection:text-sky-900 overflow-hidden">
+     <div className="h-screen bg-[#e5d0ad5e] flex text-slate-900 font-sans selection:bg-sky-100 selection:text-sky-900 overflow-hidden">
       
         <Sidebar 
             isSidebarOpen={isSidebarOpen}

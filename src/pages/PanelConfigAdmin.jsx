@@ -137,7 +137,7 @@ const PanelConfigAdmin = () => {
             key={t.id} 
             onClick={() => setActiveSub(t.id)}
             className={`px-6 py-2.5 rounded-lg text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${
-              activeSub === t.id ? 'bg-slate-900 text-white shadow-lg' : 'text-slate-400 hover:text-slate-600 hover:bg-slate-50'
+              activeSub === t.id ? 'bg-[#741121] text-[#C2964D] shadow-lg' : 'text-slate-400 hover:text-slate-600 hover:bg-slate-50'
             }`}
           >
             {t.label}
@@ -152,7 +152,7 @@ const PanelConfigAdmin = () => {
               <h3 className="text-xl font-black text-slate-800 uppercase tracking-tight">Gestión de Usuarios</h3>
               <button
                 onClick={() => setIsUserModalOpen(true)}
-                className="px-5 py-2.5 bg-sky-500 text-white text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2"
+                className="px-5 py-2.5 bg-[#741121] text-white hover:text-[#C2964D] text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2"
               >
                 <Plus size={14} /> Crear Usuario
               </button>
@@ -180,7 +180,7 @@ const PanelConfigAdmin = () => {
                       </span>
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <button className="text-sky-500 hover:underline">Editar</button>
+                      <button className="text-[#C2964D] hover:underline">Editar</button>
                     </td>
                   </tr>
                 ))}
@@ -202,9 +202,9 @@ const PanelConfigAdmin = () => {
               ))}
             </div>
             <div className="bg-slate-50 rounded-xl p-8 flex flex-col items-center justify-center text-center space-y-4">
-              <ShieldCheck size={40} className="text-sky-500" />
+              <ShieldCheck size={40} className="text-[#C2964D]" />
               <p className="text-[11px] text-slate-400 font-medium leading-relaxed italic">"Los cambios en los pesos de categoría se registran en la auditoría del sistema y recalcularán automáticamente los scores históricos."</p>
-              <button onClick={ActualizarPesos} className="px-10 py-3 bg-slate-900 text-white text-[10px] font-black uppercase tracking-[0.2em] rounded-lg">Guardar Configuración</button>
+              <button onClick={ActualizarPesos} className="px-10 py-3 bg-[#741121] text-white hover:text-[#C2964D] text-[10px] font-black uppercase tracking-[0.2em] rounded-lg">Guardar Configuración</button>
             </div>
           </div>
         )}
@@ -213,7 +213,7 @@ const PanelConfigAdmin = () => {
           <div className="p-8 space-y-6">
             <div className="flex justify-between items-center">
               <h3 className="text-xl font-black text-slate-800 uppercase tracking-tight">Criterios de Evaluación</h3>
-              <button onClick={()=> setIsCriterionModalOpen(true)} className="px-5 py-2.5 bg-sky-500 text-white text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2">
+              <button onClick={()=> setIsCriterionModalOpen(true)} className="px-5 py-2.5 bg-[#741121] text-white hover:text-[#C2964D] text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2">
                 <Plus size={14} /> Nuevo Criterio
               </button>
             </div>
@@ -221,7 +221,7 @@ const PanelConfigAdmin = () => {
               {criterios.map((crit) => (
                 <div key={crit.id} className="p-6 bg-slate-50 rounded-xl border border-slate-100 space-y-3">
                   <div className="flex justify-between items-start">
-                    <span className="px-2 py-0.5 bg-sky-500 text-white text-[8px] font-black uppercase rounded">{crit.categorias_peso?.nombre}</span>
+                    <span className="px-2 py-0.5 bg-[#741121] text-[#C2964D] text-[8px] font-black uppercase rounded">{crit.categorias_peso?.nombre}</span>
                     <span className="text-[10px] font-black text-slate-400">{crit.categorias_peso?.peso_porcentaje}% Peso</span>
                   </div>
                   <p className="text-sm font-black text-slate-800 uppercase tracking-tight">{crit.titulo}</p>
@@ -236,7 +236,7 @@ const PanelConfigAdmin = () => {
           <div className="p-8 space-y-6">
              <div className="flex justify-between items-center">
               <h3 className="text-xl font-black text-slate-800 uppercase tracking-tight">Aliados Certificadores</h3>
-              <button onClick={()=> setIsAllyModalOpen(true)} className="px-5 py-2.5 bg-sky-500 text-white text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2">
+              <button onClick={()=> setIsAllyModalOpen(true)} className="px-5 py-2.5 bg-[#741121] text-white hover:text-[#C2964D] text-[10px] font-black uppercase tracking-widest rounded-lg flex items-center gap-2">
                 <Plus size={14} /> Registrar Aliado
               </button>
             </div>
@@ -250,7 +250,7 @@ const PanelConfigAdmin = () => {
                     <p className="text-xs font-black text-slate-800 uppercase tracking-tight">{a.nombre}</p>
                   </div>
                   <div className="pt-4 border-t border-slate-50">
-                    <span className="text-[9px] font-black text-sky-500 uppercase tracking-widest">Alcance: {a.alcance}</span>
+                    <span className="text-[9px] font-black text-[#C2964D] uppercase tracking-widest">Alcance: {a.alcance}</span>
                   </div>
                 </div>
               ))}
@@ -283,22 +283,22 @@ const PanelConfigAdmin = () => {
                     <h4 className="text-[11px] font-black text-slate-400 uppercase tracking-widest">Seguridad de Documento</h4>
                     <div className="space-y-3">
                       <label className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100 cursor-pointer">
-                        <input type="checkbox" name='qr_dinamico' checked={parametros.qr_dinamico} onChange={(e) => setParametros({...parametros, qr_dinamico: e.target.checked})} className="accent-sky-500" />
+                        <input type="checkbox" name='qr_dinamico' checked={parametros.qr_dinamico} onChange={(e) => setParametros({...parametros, qr_dinamico: e.target.checked})} className="accent-[#C2964D]" />
                         <span className="text-xs font-bold text-slate-600 uppercase tracking-tight">Habilitar Código QR Dinámico</span>
                       </label>
                       <label className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100 cursor-pointer">
-                        <input type="checkbox" name='firma_digital' checked={parametros.firma_digital} onChange={(e) => setParametros({...parametros, firma_digital: e.target.checked})} className="accent-sky-500" />
+                        <input type="checkbox" name='firma_digital' checked={parametros.firma_digital} onChange={(e) => setParametros({...parametros, firma_digital: e.target.checked})} className="accent-[#C2964D]" />
                         <span className="text-xs font-bold text-slate-600 uppercase tracking-tight">Firma Digital de Consultor</span>
                       </label>
                       <label className="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100 cursor-pointer">
-                        <input type="checkbox" name='marca_agua' checked={parametros.marca_agua} onChange={(e) => setParametros({...parametros, marca_agua: e.target.checked})} className="accent-sky-500" />
+                        <input type="checkbox" name='marca_agua' checked={parametros.marca_agua} onChange={(e) => setParametros({...parametros, marca_agua: e.target.checked})} className="accent-[#C2964D]" />
                         <span className="text-xs font-bold text-slate-600 uppercase tracking-tight">Marca de Agua de Fondo</span>
                       </label>
                     </div>
                   </div>
                 </div>
                 <div className="pt-8 border-t border-slate-200 flex justify-center">
-                  <button type='submit' className="px-10 py-4 bg-slate-900 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:bg-slate-800 transition-all">
+                  <button type='submit' className="px-10 py-4 bg-[#741121] text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:text-[#C2964D] transition-all">
                     Actualizar Estructura de Pasaporte
                   </button>
                 </div>
@@ -355,7 +355,7 @@ const PanelConfigAdmin = () => {
 
                   <div className="p-8 bg-slate-50 flex justify-end gap-4 shrink-0 border-t border-slate-100">
                     <button onClick={() => setIsUserModalOpen(false)} className="px-6 py-3 text-[11px] font-black uppercase tracking-widest text-slate-400">Cancelar</button>
-                    <button onClick={CrearUsuariosModal} className="px-10 py-3 bg-sky-500 text-white text-[11px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-sky-500/20">Guardar Registro</button>
+                    <button onClick={CrearUsuariosModal} className="px-10 py-3 bg-[#741121] text-white text-[11px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-[#74112277]">Guardar Registro</button>
                   </div>
                 </motion.div>
               </motion.div>
@@ -365,10 +365,10 @@ const PanelConfigAdmin = () => {
             {isCriterionModalOpen && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-100 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-6">
                 <motion.div initial={{ scale: 0.95, y: 20 }} animate={{ scale: 1, y: 0 }} className="bg-white max-w-xl w-full rounded-2xl shadow-2xl overflow-hidden flex flex-col">
-                  <div className="p-8 border-b border-slate-100 flex justify-between items-center shrink-0 bg-slate-900 text-white">
+                  <div className="p-8 border-b border-slate-100 flex justify-between items-center shrink-0 bg-[#741121] text-white">
                     <div>
                       <h3 className="text-xl font-black uppercase tracking-tight">Nuevo Criterio de Evaluación</h3>
-                      <p className="text-[10px] font-bold text-sky-400 uppercase tracking-widest mt-1">Configuración de Parámetros MOSOQ</p>
+                      <p className="text-[10px] font-bold text-[#C2964D] uppercase tracking-widest mt-1">Configuración de Parámetros MOSOQ</p>
                     </div>
                     <button onClick={() => setIsCriterionModalOpen(false)} className="text-white/40 hover:text-white font-black">X</button>
                   </div>
@@ -400,9 +400,9 @@ const PanelConfigAdmin = () => {
                         <textarea value={nuevoCriterio.descripcion} onChange={(e) => setNuevoCriterio({...nuevoCriterio, descripcion: e.target.value})} className="w-full p-3 bg-slate-50 border border-slate-100 rounded-xl outline-none focus:border-sky-500 text-sm h-24 no-scrollbar" placeholder="Describa qué se evalúa y qué evidencias son necesarias..."></textarea>
                       </div>
 
-                      <div className="p-4 bg-sky-50 border border-sky-100 rounded-xl flex gap-3">
-                        <AlertCircle className="text-sky-500 shrink-0" size={18} />
-                        <p className="text-[10px] text-sky-700 leading-relaxed font-medium transition-all">
+                      <div className="p-4 bg-[#7411221b] border border-sky-100 rounded-xl flex gap-3">
+                        <AlertCircle className="text-[#C2964D] shrink-0" size={18} />
+                        <p className="text-[10px] text-[#C2964D] leading-relaxed font-medium transition-all">
                           Este criterio afectará directamente al score de las empresas en la próxima re-evaluación automática.
                         </p>
                       </div>
@@ -411,7 +411,7 @@ const PanelConfigAdmin = () => {
 
                   <div className="p-8 bg-slate-50 flex justify-end gap-4 shrink-0 border-t border-slate-100">
                     <button onClick={() => setIsCriterionModalOpen(false)} className="px-6 py-3 text-[11px] font-black uppercase tracking-widest text-slate-400">Cancelar</button>
-                    <button onClick={CrearCriteriosModal} className="px-10 py-3 bg-sky-500 text-white text-[11px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-sky-500/20 hover:bg-sky-600 transition-all">Crear Criterio</button>
+                    <button onClick={CrearCriteriosModal} className="px-10 py-3 bg-[#741121] text-white text-[11px] font-black uppercase tracking-widest rounded-xl shadow-xl shadow-[#7411226f] transition-all">Crear Criterio</button>
                   </div>
                 </motion.div>
               </motion.div>

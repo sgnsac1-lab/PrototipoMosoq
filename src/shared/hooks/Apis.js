@@ -144,11 +144,31 @@ const supabaseApis = () => {
         }
     }
 
+    const Listar_empresas = async() => {
+        try {
+            const response = await supabase.from('empresas').select(`*,sector_economico (
+                nombre
+                )`)
+            return response.data
+        } catch (error) {
+            throw error.response
+        }
+    }
+
+    const Crear_empresa = async(objeto) => {
+        try {
+            const response = await supabase.from('empresas').insert([objeto]).select()
+            return response.data
+        } catch (error) {
+            throw error.response
+        }
+    }
+
 
     return{
         ListarCategorias_peso, EditarCategorias_peso , ListarCriterios, ListarAliadosCertificadores, TraerParametrosPasaporte,
         CrearCriterios, CrearAliadosCertificadores, EditarParametrosPasaporte, CrearUsuarios, Listar_roles, ListarUsuarios,
-        loginUsuario
+        loginUsuario, Listar_empresas, Crear_empresa
 
     }
     

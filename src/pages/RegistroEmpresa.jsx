@@ -1,9 +1,38 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import { ArrowRight, AlertCircle } from 'lucide-react'
+import Backend from '../shared/hooks/Apis'
 
 const RegistroEmpresa = () => {
     const [subTab, setSubTab] = useState('datos')
+    const {Crear_empresa, ListarCategorias_peso} = Backend()
+    const [categorias, setCategorias] = useState([])
+    const [empresa, setEmpresa] = useState({
+      razon_social: '',
+      ruc: '',
+      direccion_fiscal: '',
+      ubicacion: '',
+      nombre_representante: '',
+      correo_representante: '',
+      telefono_representante: '',
+      sector_economico: '',
+      nro_trabajadores: '',
+      anios_experiencia: '',
+    })
+
+    const Crear = async() => {
+      await Crear_empresa(empresa)
+      alert("Empresa Creada Exitosamente")
+    }
+
+    const TraerDatos = async() => {
+      const data = await ListarCategorias_peso()
+      setCategorias(data)
+    }
+
+    useEffect(()=>{
+      TraerDatos()
+    },[])
 
   return (
     <div id="module-registration" className="max-w-4xl mx-auto space-y-6">
@@ -40,19 +69,19 @@ const RegistroEmpresa = () => {
                 <>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Razón Social *</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Nombre de la empresa" />
+                    <input value={empresa.razon_social} onChange={(e) => setEmpresa({...empresa, razon_social: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Nombre de la empresa" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">RUC *</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="20XXXXXXXXX" />
+                    <input value={empresa.ruc} onChange={(e) => setEmpresa({...empresa, ruc: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="20XXXXXXXXX" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Dirección Fiscal</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Av. Principal 123" />
+                    <input value={empresa.direccion_fiscal} onChange={(e) => setEmpresa({...empresa, direccion_fiscal: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Av. Principal 123" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Ciudad / Ubicación</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Piura, Perú" />
+                    <input value={empresa.ubicacion} onChange={(e) => setEmpresa({...empresa, ubicacion: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" placeholder="Piura, Perú" />
                   </div>
                 </>
               )}
@@ -60,15 +89,15 @@ const RegistroEmpresa = () => {
                 <>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Nombre Representante *</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
+                    <input value={empresa.nombre_representante} onChange={(e) => setEmpresa({...empresa, nombre_representante: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Correo Electrónico *</label>
-                    <input type="email" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
+                    <input value={empresa.correo_representante} onChange={(e) => setEmpresa({...empresa, correo_representante: e.target.value})} type="email" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Teléfono Directo</label>
-                    <input type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
+                    <input value={empresa.telefono_representante} onChange={(e) => setEmpresa({...empresa, telefono_representante: e.target.value})} type="text" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
                   </div>
                 </>
               )}
@@ -76,19 +105,19 @@ const RegistroEmpresa = () => {
                 <>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Sector Económico</label>
-                    <select className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm">
-                      <option>Transporte & Logística</option>
-                      <option>Construcción</option>
-                      <option>Agroindustria</option>
+                    <select value={empresa.sector_economico} onChange={(e) => setEmpresa({...empresa, sector_economico: e.target.value})} className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm">
+                      {categorias.map(c => (
+                        <option value={c.id} key={c.id}>{c.nombre}</option>
+                      ))}
                     </select>
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Nro de Trabajadores</label>
-                    <input type="number" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
+                    <input value={empresa.nro_trabajadores} onChange={(e) => setEmpresa({...empresa, nro_trabajadores: e.target.value})} type="number" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
                   </div>
                   <div className="space-y-1.5">
                     <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Años de Experiencia</label>
-                    <input type="number" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
+                    <input value={empresa.anios_experiencia} onChange={(e) => setEmpresa({...empresa, anios_experiencia: e.target.value})} type="number" className="w-full p-3 rounded-lg border border-slate-200 focus:border-sky-500 outline-none text-sm" />
                   </div>
                 </>
               )}
@@ -97,9 +126,11 @@ const RegistroEmpresa = () => {
           
           <div className="mt-10 pt-6 border-t border-slate-50 flex justify-between items-center">
             <p className="text-[9px] text-slate-400 italic">Cada empresa cuenta con un código único de registro.</p>
-            <button className="px-10 py-3 bg-sky-500 hover:bg-sky-600 text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-xl shadow-sky-500/20 transition-all flex items-center gap-2">
-              Registrar Empresa <ArrowRight size={14} />
-            </button>
+            {subTab == 'operaciones' && (
+              <button onClick={Crear} className="px-10 py-3 bg-sky-500 hover:bg-sky-600 text-white text-[10px] font-black uppercase tracking-widest rounded-lg shadow-xl shadow-sky-500/20 transition-all flex items-center gap-2">
+                Registrar Empresa <ArrowRight size={14} />
+              </button>
+            )}
           </div>
         </div>
       </div>

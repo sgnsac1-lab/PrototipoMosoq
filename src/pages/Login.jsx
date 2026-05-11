@@ -48,7 +48,7 @@ const Login = () => {
                   <div className="relative flex justify-center text-[10px] font-black uppercase text-slate-300 bg-white px-4">Proceso Proveedores</div>
                 </div>
                 <button onClick={() => setStep('register')} className="w-full py-4 bg-white border-2 border-slate-100 text-slate-800 text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:border-sky-500 hover:text-sky-600 transition-all">
-                  Soy Empresa (Nuevo Registro)
+                  Soy Empresa
                 </button>
               </div>
             </div>
@@ -59,9 +59,9 @@ const Login = () => {
           <motion.div key="login" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.95 }} className="max-w-md w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
             <div className="p-10 space-y-8">
               <div className="text-center space-y-2">
-                <div className="w-16 h-16 bg-slate-900 rounded-2xl mx-auto flex items-center justify-center text-white shadow-xl font-black italic text-2xl mb-4">M</div>
-                <h2 className="text-xl font-black text-slate-800 uppercase tracking-tight">Acceso Corporativo</h2>
-                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em]">Panel Administrativo Central</p>
+                <div className="w-16 h-16 bg-sky-500 rounded-2xl mx-auto flex items-center justify-center text-white shadow-xl font-black italic text-2xl mb-4">M</div>
+                <h2 className="text-xl font-black text-slate-800 uppercase tracking-tight">Acceso</h2>
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em]">Login Mossoq</p>
               </div>
               
               <form onSubmit={handleLogin} className="space-y-6 text-left">
@@ -135,10 +135,24 @@ const Login = () => {
                   <input type="password" className="w-full p-3 bg-slate-50 border border-slate-100 rounded-xl outline-none focus:border-sky-500 text-sm" />
                 </div>
               </div>
-              <button onClick={() => setStep('payment')} className="w-full py-4 bg-sky-500 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:bg-sky-600 transition-all flex items-center justify-center gap-2">
-                Continuar <ArrowRight size={16} />
-              </button>
-              <button onClick={() => setStep('select')} className="w-full text-[10px] font-black text-slate-300 uppercase">Volver</button>
+              <div className="space-y-4">
+                <div className="text-center pt-2">
+                  <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">¿Tienes una cuenta?</p>
+                  <button 
+                    onClick={() => setStep('login')}
+                    className="text-sky-500 font-black text-[11px] uppercase tracking-widest hover:text-sky-600 transition-colors"
+                  >
+                    Ya tengo cuenta, iniciar sesión
+                  </button>
+                </div>
+                
+                <button onClick={() => setStep('payment')} className="w-full py-4 bg-sky-500 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:bg-sky-600 transition-all flex items-center justify-center gap-2">
+                  Continuar <ArrowRight size={16} />
+                </button>
+                
+                <button onClick={() => setStep('select')} className="w-full text-[10px] font-black text-slate-300 uppercase">Volver</button>
+              </div>
+
             </div>
           </motion.div>
         )}
@@ -172,8 +186,8 @@ const Login = () => {
 
               <div className="space-y-4">
                 <p className="text-[9px] text-slate-400 uppercase font-black text-center tracking-widest">Pago Protegido por MOSOQ Secure</p>
-                <Link to={Paths.RegistroEmpresa} className="w-full flex justify-center py-4 bg-emerald-500 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:bg-emerald-600 transition-all shadow-xl shadow-emerald-500/20">
-                  Confirmar Pago y Acceder
+                <Link to={Paths.RegistroEmpresa} className="w-full flex justify-center p-4 bg-emerald-500 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:bg-emerald-600 transition-all shadow-xl shadow-emerald-500/20 text-center">
+                  Confirmar Pago y Acceder (demo gratuita)
                 </Link>
               </div>
             </div>

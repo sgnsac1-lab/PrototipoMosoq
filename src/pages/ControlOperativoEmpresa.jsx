@@ -39,12 +39,21 @@ const ControlOperativoEmpresa = () => {
             <h3 className="text-[10px] font-black text-slate-300 uppercase tracking-[0.25em] mb-6">Evidencia Fotográfica de Campo</h3>
             <div className="grid grid-cols-2 gap-4">
                 {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="aspect-square bg-slate-100 rounded-xl border-2 border-dashed border-slate-200 flex flex-col items-center justify-center gap-2 text-slate-400 group hover:border-sky-300 hover:text-sky-500 transition-all cursor-pointer overflow-hidden relative">
-                    <Plus size={24} />
-                    <span className="text-[9px] font-black uppercase">Cargar Foto {i}</span>
-                    <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/5 transition-all"></div>
+                <div 
+                key={i} 
+                className="aspect-square bg-slate-100 rounded-xl border-2 border-dashed border-slate-200 flex flex-col items-center justify-center gap-2 text-slate-400 group hover:border-sky-300 hover:text-sky-500 transition-all cursor-pointer overflow-hidden relative"
+                >
+                <Plus size={24} />
+                <span className="text-[9px] font-black uppercase">Cargar Foto {i}</span>
+                
+                <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/5 transition-all"></div>
+
+                <input
+                    type="file"
+                    className="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10"
+                />
                 </div>
-                ))}
+                ))} 
             </div>
             <div className="p-4 bg-red-50 border border-red-100 rounded-lg">
                 <p className="text-[10px] font-bold text-red-600 uppercase tracking-tight leading-relaxed">⚠ Si no hay evidencia fotográfica, el estado figurará como PENDIENTE de Score.</p>

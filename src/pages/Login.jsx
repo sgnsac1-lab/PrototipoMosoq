@@ -54,6 +54,11 @@ const Login = () => {
                   Soy Empresa
                 </button>
               </div>
+              <div className="space-y-4 pt-6">
+                <a href='https://drive.google.com/file/d/1e9nIH98ISAAU1Hj63XrAX90mXIOvBQfW/view?usp=sharing' className='w-full py-4 px-2 bg-[#1e70ae] border-2 border-slate-100 text-white text-[11px] font-black uppercase tracking-[0.2em] rounded-xl hover:border-[#C2964D] hover:text-[#C2964D]' target='_blank'>
+                  Manual de Usuario
+                </a>
+              </div>
             </div>
           </motion.div>
         )}
